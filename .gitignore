@@ -1,0 +1,12 @@
+# Byte-compiled / cache (Python generates these automatically)
+__pycache__/
+*.py[cod]
+
+# Virtual environments (large and machine-specific)
+venv/
+.env
+*.env
+
+# OS generated files (not useful in repo)
+.DS_Store
+Thumbs.db

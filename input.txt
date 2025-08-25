@@ -1,0 +1,3 @@
+hello there
+this will become uppercase
+python is fun!
